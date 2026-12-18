@@ -2,9 +2,8 @@ name: Update prices
 
 on:
   schedule:
-    - cron: '*/30 0-12 * * *'   # every 30 min between 06:00 and 18:00 Nepal time
-    - cron: '15 14 * * *'       # one late check
-  workflow_dispatch:            # "Run workflow" button
+    - cron: '*/5 * * * *'       # backup schedule (GitHub often delays this)
+  workflow_dispatch:            # lets cron-job.org (or the "Run workflow" button) start it right now
 
 permissions:
   contents: write
@@ -16,6 +15,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -28,4 +28,4 @@ jobs:
           git config user.name  "price-bot"
           git config user.email "price-bot@users.noreply.github.com"
           git add patro/data
-          if git diff --cached --quiet; then echo "no changes"; else git commit -m "data: update prices $(date -u +%F\ %H:%M)" && git push; fi
+          if git diff --cached --quiet; then echo "no changes"; else git commit -m "data: update prices $(date -u +%F\ %H:%M)" && git pull --rebase -q && git push; fi
