@@ -1,10 +1,494 @@
 {
- "live": false,
- "updated": "2026-12-15T00:00:00Z",
+ "live": true,
+ "updated": "2026-12-18T05:42:30.642Z",
  "days": [
+  {
+   "date": "2026-12-18",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     147.38,
+     147.98
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     157.7,
+     158.34
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     188.33,
+     189.1
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     169.49,
+     170.18
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     94.57,
+     94.96
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     101.95,
+     102.37
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     113.12,
+     113.58
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.1,
+     9.14
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     21.97,
+     22.06
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     39.29,
+     39.45
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     40.42,
+     40.58
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.33,
+     4.34
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     40.12,
+     40.29
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     35.24,
+     35.38
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     10.95,
+     11
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     13.92,
+     13.97
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     21.09,
+     21.18
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     18.81,
+     18.89
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     475.11,
+     477.05
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     390.88,
+     392.47
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     382.8,
+     384.35
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     147.05,
+     147.65
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     157.71,
+     158.35
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     188.04,
+     188.81
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     168.89,
+     169.58
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     94.24,
+     94.63
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     101.73,
+     102.14
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     112.88,
+     113.34
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.07,
+     9.11
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     21.91,
+     22
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     39.19,
+     39.35
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     40.33,
+     40.5
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.33,
+     4.34
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     40.04,
+     40.2
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     35.17,
+     35.31
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     10.84,
+     10.88
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     13.85,
+     13.9
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     21.1,
+     21.18
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     18.77,
+     18.85
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     474.43,
+     476.37
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     390.02,
+     391.61
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     381.94,
+     383.5
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     146.89,
+     147.49
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     157.78,
+     158.43
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     188.61,
+     189.38
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     169.28,
+     169.97
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     94.69,
+     95.07
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     101.82,
+     102.24
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     112.96,
+     113.42
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.08,
+     9.11
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     21.93,
+     22.02
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     39.13,
+     39.29
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     40.29,
+     40.45
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.32,
+     4.34
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     39.99,
+     40.16
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     35.14,
+     35.28
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     10.97,
+     11.01
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     13.92,
+     13.98
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     21.11,
+     21.19
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     18.75,
+     18.83
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     473.92,
+     475.85
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     389.6,
+     391.19
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     381.52,
+     383.08
+    ]
+   ]
+  },
   {
    "date": "2026-12-15",
    "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
     [
      "USD",
      "U.S. Dollar",
@@ -151,13 +635,14157 @@
      1,
      382.33,
      383.89
-    ],
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "rates": [
     [
      "INR",
      "Indian Rupee",
      100,
      160,
      160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     147.58,
+     148.18
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     159.14,
+     159.79
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     190.71,
+     191.49
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     171,
+     171.69
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     96.28,
+     96.67
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     102.61,
+     103.03
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     113.81,
+     114.27
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.14,
+     9.18
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.09,
+     22.18
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     39.32,
+     39.48
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     40.48,
+     40.64
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.35,
+     4.36
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     40.18,
+     40.34
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     35.37,
+     35.51
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.14,
+     11.18
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     14.13,
+     14.19
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     21.29,
+     21.38
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     18.85,
+     18.92
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     476.99,
+     478.93
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     391.29,
+     392.88
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     383.31,
+     384.87
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     147.58,
+     148.18
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     160,
+     160.65
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     191.37,
+     192.15
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     172.44,
+     173.14
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     96.46,
+     96.85
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     102.93,
+     103.35
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     113.9,
+     114.37
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.15,
+     9.19
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.1,
+     22.19
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     39.31,
+     39.47
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     40.49,
+     40.66
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.35,
+     4.37
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     40.18,
+     40.35
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     35.37,
+     35.51
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.14,
+     11.19
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     14.18,
+     14.24
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     21.4,
+     21.49
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     18.85,
+     18.92
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     476.99,
+     478.93
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     391.43,
+     393.02
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     383.31,
+     384.87
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     147.58,
+     148.18
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     160,
+     160.65
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     191.37,
+     192.15
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     172.44,
+     173.14
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     96.46,
+     96.85
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     102.93,
+     103.35
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     113.9,
+     114.37
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.15,
+     9.19
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.1,
+     22.19
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     39.31,
+     39.47
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     40.49,
+     40.66
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.35,
+     4.37
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     40.18,
+     40.35
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     35.37,
+     35.51
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.14,
+     11.19
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     14.18,
+     14.24
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     21.4,
+     21.49
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     18.85,
+     18.92
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     476.99,
+     478.93
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     391.43,
+     393.02
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     383.31,
+     384.87
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     148.13,
+     148.73
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     160.96,
+     161.61
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     193.07,
+     193.85
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     172.55,
+     173.24
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     97.53,
+     97.92
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     103.48,
+     103.9
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     114.59,
+     115.06
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.2,
+     9.23
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.2,
+     22.29
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     39.45,
+     39.61
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     40.65,
+     40.82
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.37,
+     4.39
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     40.33,
+     40.49
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     35.72,
+     35.86
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.21,
+     11.26
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     14.28,
+     14.34
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     21.53,
+     21.62
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     18.91,
+     18.99
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     478.77,
+     480.7
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     392.89,
+     394.48
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     384.74,
+     386.3
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     147.76,
+     148.36
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     160.59,
+     161.24
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     192.45,
+     193.23
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     172.88,
+     173.58
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     97.34,
+     97.73
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     103.67,
+     104.09
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     114.22,
+     114.68
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.17,
+     9.2
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.14,
+     22.23
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     39.35,
+     39.51
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     40.56,
+     40.73
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.35,
+     4.37
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     40.23,
+     40.39
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     35.75,
+     35.89
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.19,
+     11.23
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     14.28,
+     14.34
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     21.49,
+     21.57
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     18.87,
+     18.95
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     477.57,
+     479.51
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     391.91,
+     393.5
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     383.78,
+     385.34
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     147.76,
+     148.36
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     160.32,
+     160.97
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     192.01,
+     192.79
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     172.76,
+     173.46
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     97.13,
+     97.52
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     103.64,
+     104.06
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     114.22,
+     114.69
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.2,
+     9.24
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.14,
+     22.23
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     39.36,
+     39.52
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     40.53,
+     40.7
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.36,
+     4.38
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     40.23,
+     40.39
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     35.67,
+     35.81
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.19,
+     11.23
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     14.26,
+     14.32
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     21.45,
+     21.54
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     18.87,
+     18.95
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     477.57,
+     479.51
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     391.88,
+     393.48
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     383.78,
+     385.34
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     148.07,
+     148.67
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     160.7,
+     161.35
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     192.44,
+     193.22
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     173.83,
+     174.54
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     97.76,
+     98.15
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     104.17,
+     104.59
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     114.5,
+     114.97
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.23,
+     9.27
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.21,
+     22.3
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     39.45,
+     39.61
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     40.61,
+     40.78
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.38,
+     4.39
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     40.31,
+     40.48
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     35.57,
+     35.71
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.29,
+     11.33
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     14.32,
+     14.38
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     21.5,
+     21.59
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     18.9,
+     18.98
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     478.42,
+     480.36
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     392.71,
+     394.3
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     384.59,
+     386.15
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     148.46,
+     149.06
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     160.75,
+     161.39
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     192.81,
+     193.58
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     174.14,
+     174.84
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     97.74,
+     98.13
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     104.3,
+     104.72
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     114.6,
+     115.06
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.24,
+     9.28
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.26,
+     22.35
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     39.56,
+     39.71
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     40.72,
+     40.88
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.37,
+     4.39
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     40.42,
+     40.59
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     35.45,
+     35.59
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.26,
+     11.31
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     14.32,
+     14.38
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     21.51,
+     21.6
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     18.95,
+     19.03
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     479.68,
+     481.62
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     393.74,
+     395.33
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     385.6,
+     387.16
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     148.46,
+     149.06
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     160.4,
+     161.04
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     191.85,
+     192.62
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     173.81,
+     174.51
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     97.35,
+     97.75
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     103.91,
+     104.33
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     114.45,
+     114.91
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.22,
+     9.25
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.26,
+     22.35
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     39.55,
+     39.71
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     40.72,
+     40.88
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.36,
+     4.38
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     40.42,
+     40.58
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     35.45,
+     35.59
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.22,
+     11.27
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     14.24,
+     14.3
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     21.46,
+     21.55
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     18.95,
+     19.03
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     479.68,
+     481.62
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     393.74,
+     395.33
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     385.6,
+     387.16
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     148.46,
+     149.06
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     160.4,
+     161.04
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     191.85,
+     192.62
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     173.81,
+     174.51
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     97.35,
+     97.75
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     103.91,
+     104.33
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     114.45,
+     114.91
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.22,
+     9.25
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.26,
+     22.35
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     39.55,
+     39.71
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     40.72,
+     40.88
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.36,
+     4.38
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     40.42,
+     40.58
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     35.45,
+     35.59
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.22,
+     11.27
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     14.24,
+     14.3
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     21.46,
+     21.55
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     18.95,
+     19.03
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     479.68,
+     481.62
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     393.74,
+     395.33
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     385.6,
+     387.16
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     148.44,
+     149.04
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     160.92,
+     161.57
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     192.65,
+     193.42
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     175.15,
+     175.86
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     98.5,
+     98.9
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     104.17,
+     104.59
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     114.75,
+     115.21
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.26,
+     9.3
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.3,
+     22.39
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     39.55,
+     39.71
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     40.72,
+     40.89
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.38,
+     4.4
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     40.41,
+     40.58
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     35.61,
+     35.76
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.23,
+     11.28
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     14.35,
+     14.4
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     21.53,
+     21.62
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     18.95,
+     19.03
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     479.61,
+     481.55
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     393.69,
+     395.28
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     385.55,
+     387.11
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     148.48,
+     149.08
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     161.31,
+     161.96
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     193.27,
+     194.05
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     174.87,
+     175.57
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     98.47,
+     98.87
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     104.15,
+     104.57
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     114.71,
+     115.17
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.2,
+     9.24
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.29,
+     22.38
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     39.56,
+     39.72
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     40.73,
+     40.9
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.36,
+     4.38
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     40.43,
+     40.59
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     35.67,
+     35.81
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.18,
+     11.22
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     14.41,
+     14.46
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     21.58,
+     21.67
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     18.95,
+     19.03
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     479.97,
+     481.91
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     393.79,
+     395.39
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     385.65,
+     387.21
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     147.71,
+     148.31
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     161.27,
+     161.92
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     193.3,
+     194.09
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     176.03,
+     176.75
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     98.21,
+     98.61
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     103.59,
+     104.02
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     114.48,
+     114.94
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.25,
+     9.29
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.17,
+     22.26
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     39.36,
+     39.52
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     40.52,
+     40.69
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.36,
+     4.38
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     40.21,
+     40.38
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     35.74,
+     35.88
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.14,
+     11.18
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     14.41,
+     14.47
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     21.58,
+     21.67
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     18.84,
+     18.92
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     477.79,
+     479.73
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     391.75,
+     393.34
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     383.65,
+     385.21
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     147.39,
+     147.99
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     160.61,
+     161.26
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     192.52,
+     193.3
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     175.52,
+     176.23
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     97.46,
+     97.86
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     103.2,
+     103.62
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     114.15,
+     114.61
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.23,
+     9.26
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.16,
+     22.25
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     39.28,
+     39.44
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     40.43,
+     40.6
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.35,
+     4.37
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     40.13,
+     40.29
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     35.71,
+     35.86
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.1,
+     11.14
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     14.3,
+     14.36
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     21.49,
+     21.58
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     18.82,
+     18.9
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     476.99,
+     478.93
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     390.9,
+     392.49
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     382.82,
+     384.38
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     148.49,
+     149.09
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     162.37,
+     163.03
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     194.51,
+     195.29
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     177.57,
+     178.28
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     98.72,
+     99.12
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     104.21,
+     104.64
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     115.05,
+     115.52
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.31,
+     9.34
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.31,
+     22.4
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     39.58,
+     39.74
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     40.73,
+     40.89
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.38,
+     4.4
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     40.43,
+     40.59
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     36.02,
+     36.16
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.14,
+     11.18
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     14.46,
+     14.52
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     21.73,
+     21.81
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     18.96,
+     19.04
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     480.71,
+     482.65
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     393.85,
+     395.44
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     385.68,
+     387.24
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     148.48,
+     149.08
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     162.7,
+     163.36
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     194.87,
+     195.66
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     177.63,
+     178.35
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     99.09,
+     99.49
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     104.22,
+     104.64
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     115.13,
+     115.6
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.31,
+     9.34
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.31,
+     22.4
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     39.58,
+     39.74
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     40.72,
+     40.89
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.38,
+     4.4
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     40.43,
+     40.59
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     36.02,
+     36.16
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.14,
+     11.18
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     14.54,
+     14.6
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     21.77,
+     21.86
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     18.97,
+     19.04
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     480.67,
+     482.62
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     393.82,
+     395.41
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     385.65,
+     387.21
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     148.48,
+     149.08
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     162.7,
+     163.36
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     194.87,
+     195.66
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     177.63,
+     178.35
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     99.09,
+     99.49
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     104.22,
+     104.64
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     115.13,
+     115.6
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.31,
+     9.34
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.31,
+     22.4
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     39.58,
+     39.74
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     40.72,
+     40.89
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.38,
+     4.4
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     40.43,
+     40.59
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     36.02,
+     36.16
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.14,
+     11.18
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     14.54,
+     14.6
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     21.77,
+     21.86
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     18.97,
+     19.04
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     480.67,
+     482.62
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     393.82,
+     395.41
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     385.65,
+     387.21
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-27",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     147.62,
+     148.22
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     161.95,
+     162.61
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     193.52,
+     194.31
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     177.1,
+     177.82
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     97.9,
+     98.3
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     103.76,
+     104.18
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     114.4,
+     114.87
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.27,
+     9.31
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.16,
+     22.25
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     39.35,
+     39.51
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     40.49,
+     40.65
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.33,
+     4.35
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     40.19,
+     40.36
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     35.87,
+     36.02
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     10.98,
+     11.02
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     14.44,
+     14.5
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     21.67,
+     21.76
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     18.83,
+     18.91
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     477.89,
+     479.83
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     391.54,
+     393.14
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     383.42,
+     384.98
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-26",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     147.28,
+     147.88
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     161.12,
+     161.78
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     192.35,
+     193.13
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     176.52,
+     177.24
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     96.72,
+     97.11
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     103.07,
+     103.49
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     113.98,
+     114.44
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.24,
+     9.27
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.06,
+     22.15
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     39.26,
+     39.42
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     40.41,
+     40.57
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.31,
+     4.33
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     40.1,
+     40.26
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     35.75,
+     35.9
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     10.96,
+     11.01
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     14.34,
+     14.39
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     21.56,
+     21.64
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     18.79,
+     18.87
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     476.63,
+     478.58
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     390.63,
+     392.22
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     382.54,
+     384.09
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-25",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     148.36,
+     148.96
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     162.16,
+     162.82
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     193.82,
+     194.6
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     176.38,
+     177.09
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     98.33,
+     98.72
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     103.4,
+     103.82
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     114.91,
+     115.38
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.3,
+     9.34
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.26,
+     22.35
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     39.54,
+     39.7
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     40.7,
+     40.87
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.37,
+     4.39
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     40.4,
+     40.56
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     36.05,
+     36.19
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.04,
+     11.09
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     14.43,
+     14.49
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     21.7,
+     21.78
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     18.92,
+     19
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     479.97,
+     481.92
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     393.45,
+     395.05
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     385.34,
+     386.9
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-24",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     148.36,
+     148.96
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     162.83,
+     163.48
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     194.57,
+     195.35
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     176.81,
+     177.52
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     98.61,
+     99.01
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     103.55,
+     103.97
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     115.05,
+     115.51
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.32,
+     9.36
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.26,
+     22.35
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     39.54,
+     39.7
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     40.7,
+     40.86
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.36,
+     4.38
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     40.39,
+     40.56
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     35.98,
+     36.13
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.03,
+     11.07
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     14.52,
+     14.58
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     21.78,
+     21.87
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     18.92,
+     19
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     480.28,
+     482.23
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     393.27,
+     394.86
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     385.34,
+     386.9
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-23",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     147.98,
+     148.58
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     162.3,
+     162.96
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     193.59,
+     194.38
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     176.14,
+     176.85
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     97.92,
+     98.32
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     103.18,
+     103.59
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     114.71,
+     115.17
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.33,
+     9.37
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.16,
+     22.25
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     39.44,
+     39.6
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     40.61,
+     40.78
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.35,
+     4.37
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     40.29,
+     40.46
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     35.98,
+     36.13
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     10.99,
+     11.04
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     14.47,
+     14.53
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     21.71,
+     21.8
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     18.88,
+     18.95
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     478.9,
+     480.84
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     392.31,
+     393.9
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     384.35,
+     385.91
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-22",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     147.98,
+     148.58
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     162.41,
+     163.07
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     193.96,
+     194.75
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     175.88,
+     176.6
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     98.55,
+     98.95
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     103.33,
+     103.75
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     114.77,
+     115.24
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.32,
+     9.36
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.16,
+     22.25
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     39.44,
+     39.6
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     40.61,
+     40.78
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.36,
+     4.38
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     40.29,
+     40.45
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     35.98,
+     36.13
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.06,
+     11.11
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     14.51,
+     14.57
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     21.73,
+     21.82
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     18.88,
+     18.96
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     478.9,
+     480.84
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     392.29,
+     393.88
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     384.36,
+     385.92
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-21",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     147.98,
+     148.58
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     162.41,
+     163.07
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     193.96,
+     194.75
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     175.88,
+     176.6
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     98.55,
+     98.95
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     103.33,
+     103.75
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     114.77,
+     115.24
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.32,
+     9.36
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.16,
+     22.25
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     39.44,
+     39.6
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     40.61,
+     40.78
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.36,
+     4.38
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     40.29,
+     40.45
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     35.98,
+     36.13
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.06,
+     11.11
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     14.51,
+     14.57
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     21.73,
+     21.82
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     18.88,
+     18.96
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     478.9,
+     480.84
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     392.29,
+     393.88
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     384.36,
+     385.92
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-20",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     148.97,
+     149.57
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     163.78,
+     164.44
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     195.89,
+     196.68
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     176.81,
+     177.52
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     99.91,
+     100.32
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     104.13,
+     104.55
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     115.53,
+     116
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.32,
+     9.35
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.34,
+     22.43
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     39.71,
+     39.87
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     40.87,
+     41.03
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.4,
+     4.41
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     40.56,
+     40.73
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     36.22,
+     36.37
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.2,
+     11.25
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     14.68,
+     14.74
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     21.91,
+     22
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     18.99,
+     19.07
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     482.1,
+     484.05
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     394.88,
+     396.47
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     386.93,
+     388.49
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-19",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     149.21,
+     149.81
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     163.75,
+     164.41
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     196.53,
+     197.32
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     177.22,
+     177.93
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     100.4,
+     100.8
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     104.22,
+     104.64
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     115.71,
+     116.18
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.37,
+     9.41
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.39,
+     22.48
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     39.77,
+     39.93
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     40.94,
+     41.1
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.39,
+     4.41
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     40.63,
+     40.79
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     36.25,
+     36.4
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.2,
+     11.25
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     14.7,
+     14.76
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     21.91,
+     22
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.02,
+     19.09
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     483.04,
+     484.98
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     395.52,
+     397.11
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     387.55,
+     389.11
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-18",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     149.26,
+     149.86
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     164.12,
+     164.78
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     196.9,
+     197.69
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     178.07,
+     178.79
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     100.49,
+     100.89
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     104.42,
+     104.84
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     115.86,
+     116.32
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.39,
+     9.43
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.39,
+     22.48
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     39.78,
+     39.94
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     40.95,
+     41.11
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.41,
+     4.43
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     40.64,
+     40.8
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     36.46,
+     36.61
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.17,
+     11.22
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     14.78,
+     14.84
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     21.95,
+     22.04
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.02,
+     19.1
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     483.35,
+     485.3
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     395.71,
+     397.3
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     387.67,
+     389.23
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-17",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     149.98,
+     150.58
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     165.11,
+     165.77
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     197.78,
+     198.57
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     178.47,
+     179.19
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     101.27,
+     101.68
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     104.99,
+     105.41
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     116.34,
+     116.81
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.4,
+     9.44
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.5,
+     22.59
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     39.96,
+     40.12
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     41.15,
+     41.31
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.42,
+     4.44
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     40.84,
+     41
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     36.63,
+     36.77
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.24,
+     11.28
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     14.88,
+     14.94
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     22.09,
+     22.17
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.12,
+     19.19
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     485.69,
+     487.63
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     397.61,
+     399.2
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     389.54,
+     391.1
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-16",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     150.49,
+     151.09
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     165.88,
+     166.54
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     198.9,
+     199.69
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     179.38,
+     180.09
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     101.91,
+     102.32
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     105.46,
+     105.88
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     116.85,
+     117.32
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.42,
+     9.46
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.56,
+     22.65
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.1,
+     40.26
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     41.3,
+     41.47
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.44,
+     4.46
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     40.97,
+     41.14
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     36.82,
+     36.96
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.27,
+     11.31
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     14.94,
+     15
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     22.19,
+     22.28
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.18,
+     19.26
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     487.65,
+     489.6
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     399.07,
+     400.66
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     390.87,
+     392.43
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-15",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     150.49,
+     151.09
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     166.43,
+     167.1
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     199.16,
+     199.95
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     179.79,
+     180.5
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     102.27,
+     102.68
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     105.54,
+     105.96
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     116.92,
+     117.39
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.41,
+     9.45
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.56,
+     22.65
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.1,
+     40.26
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     41.29,
+     41.45
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.45,
+     4.46
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     40.98,
+     41.14
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     36.82,
+     36.96
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.26,
+     11.31
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.01,
+     15.07
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     22.26,
+     22.35
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.18,
+     19.26
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     487.65,
+     489.6
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     399.02,
+     400.61
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     390.87,
+     392.43
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-14",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     150.49,
+     151.09
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     166.43,
+     167.1
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     199.16,
+     199.95
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     179.79,
+     180.5
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     102.27,
+     102.68
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     105.54,
+     105.96
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     116.92,
+     117.39
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.41,
+     9.45
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.56,
+     22.65
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.1,
+     40.26
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     41.29,
+     41.45
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.45,
+     4.46
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     40.98,
+     41.14
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     36.82,
+     36.96
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.26,
+     11.31
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.01,
+     15.07
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     22.26,
+     22.35
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.18,
+     19.26
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     487.65,
+     489.6
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     399.02,
+     400.61
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     390.87,
+     392.43
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-13",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     150.18,
+     150.78
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     166.6,
+     167.27
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     199.31,
+     200.11
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     180.56,
+     181.28
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     102.52,
+     102.93
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     105.37,
+     105.79
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     116.89,
+     117.35
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.4,
+     9.44
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.52,
+     22.61
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.02,
+     40.18
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     41.2,
+     41.37
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.45,
+     4.46
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     40.89,
+     41.05
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     36.82,
+     36.97
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.28,
+     11.32
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.07,
+     15.13
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     22.29,
+     22.38
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.14,
+     19.22
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     486.65,
+     488.59
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     398.25,
+     399.84
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     390.06,
+     391.62
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-12",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     149.61,
+     150.21
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     166.64,
+     167.3
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     199.36,
+     200.16
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     180.61,
+     181.34
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     102.74,
+     103.15
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     105.22,
+     105.64
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     116.68,
+     117.15
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.41,
+     9.45
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.43,
+     22.52
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     39.86,
+     40.02
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     41.05,
+     41.21
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.45,
+     4.46
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     40.73,
+     40.9
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     36.73,
+     36.87
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.23,
+     11.27
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.08,
+     15.14
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     22.29,
+     22.38
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.07,
+     19.15
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     485.35,
+     487.3
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     396.69,
+     398.28
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     388.58,
+     390.14
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-11",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     149.99,
+     150.59
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     168.41,
+     169.08
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     201.41,
+     202.22
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     182.78,
+     183.51
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     103.69,
+     104.1
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     106.11,
+     106.53
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     117.38,
+     117.85
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.49,
+     9.52
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.49,
+     22.58
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     39.96,
+     40.12
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     41.15,
+     41.31
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.49,
+     4.51
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     40.84,
+     41
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     36.98,
+     37.13
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.22,
+     11.26
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.32,
+     15.38
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     22.53,
+     22.62
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.12,
+     19.2
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     486.98,
+     488.93
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     397.64,
+     399.23
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     389.57,
+     391.13
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-10",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     149.99,
+     150.59
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     167.89,
+     168.56
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     201.26,
+     202.07
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     183.35,
+     184.08
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     103.57,
+     103.98
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     106.53,
+     106.95
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     117.2,
+     117.67
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.49,
+     9.53
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.48,
+     22.57
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     39.96,
+     40.12
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     41.15,
+     41.31
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.47,
+     4.49
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     40.84,
+     41
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     36.95,
+     37.1
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.12,
+     11.17
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.27,
+     15.33
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     22.46,
+     22.55
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.13,
+     19.2
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     486.59,
+     488.53
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     397.64,
+     399.23
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     389.57,
+     391.13
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-09",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     149.96,
+     150.56
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     167.12,
+     167.78
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     200.2,
+     201.01
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     182.76,
+     183.49
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     102.96,
+     103.37
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     106.13,
+     106.56
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     116.89,
+     117.36
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.46,
+     9.5
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.46,
+     22.55
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     39.95,
+     40.11
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     41.16,
+     41.32
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.47,
+     4.48
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     40.83,
+     40.99
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     36.95,
+     37.09
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11,
+     11.04
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.16,
+     15.22
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     22.35,
+     22.44
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.13,
+     19.2
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     487.12,
+     489.07
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     397.46,
+     399.05
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     389.49,
+     391.05
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-08",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     149.96,
+     150.56
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     167.54,
+     168.21
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     200.74,
+     201.55
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     183.19,
+     183.92
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     103.02,
+     103.43
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     106.51,
+     106.94
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     117.03,
+     117.5
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.47,
+     9.51
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.48,
+     22.57
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     39.95,
+     40.11
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     41.16,
+     41.32
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.47,
+     4.49
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     40.83,
+     40.99
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     36.95,
+     37.09
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.08,
+     11.12
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.18,
+     15.24
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     22.41,
+     22.5
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.13,
+     19.21
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     487.12,
+     489.07
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     397.46,
+     399.05
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     389.49,
+     391.05
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-07",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     149.96,
+     150.56
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     167.54,
+     168.21
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     200.74,
+     201.55
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     183.19,
+     183.92
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     103.02,
+     103.43
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     106.51,
+     106.94
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     117.03,
+     117.5
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.47,
+     9.51
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.48,
+     22.57
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     39.95,
+     40.11
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     41.16,
+     41.32
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.47,
+     4.49
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     40.83,
+     40.99
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     36.95,
+     37.09
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.08,
+     11.12
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.18,
+     15.24
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     22.41,
+     22.5
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.13,
+     19.21
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     487.12,
+     489.07
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     397.46,
+     399.05
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     389.49,
+     391.05
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-06",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     150.87,
+     151.47
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     169.46,
+     170.13
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     203.11,
+     203.92
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     184.6,
+     185.33
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     105.79,
+     106.21
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     108.11,
+     108.54
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     118.17,
+     118.64
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.53,
+     9.57
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.62,
+     22.71
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.19,
+     40.35
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     41.39,
+     41.55
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.51,
+     4.53
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     41.07,
+     41.24
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.29,
+     37.44
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.25,
+     11.29
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.46,
+     15.52
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     22.67,
+     22.76
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.23,
+     19.31
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     490.08,
+     492.03
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     399.89,
+     401.48
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     391.85,
+     393.41
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-05",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     151.13,
+     151.73
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     170.16,
+     170.84
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     203.9,
+     204.71
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     185.15,
+     185.89
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     106.03,
+     106.45
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     108.36,
+     108.79
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     118.25,
+     118.72
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.54,
+     9.58
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.64,
+     22.73
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.26,
+     40.42
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     41.46,
+     41.62
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.49,
+     4.51
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     41.15,
+     41.31
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.19,
+     37.34
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.28,
+     11.33
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.53,
+     15.59
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     22.77,
+     22.86
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.26,
+     19.34
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     490.92,
+     492.87
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     400.61,
+     402.2
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     392.53,
+     394.09
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-04",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     151.29,
+     151.89
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     169.19,
+     169.86
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     202.89,
+     203.69
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     184.83,
+     185.56
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     105.5,
+     105.92
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     108.26,
+     108.69
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     118.11,
+     118.58
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.56,
+     9.6
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.68,
+     22.77
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.31,
+     40.47
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     41.49,
+     41.66
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.48,
+     4.5
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     41.19,
+     41.35
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.11,
+     37.26
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.25,
+     11.3
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.44,
+     15.5
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     22.64,
+     22.73
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.28,
+     19.36
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     491.12,
+     493.07
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     401.03,
+     402.62
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     392.95,
+     394.5
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-03",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     151.55,
+     152.15
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     170.01,
+     170.68
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     203.41,
+     204.22
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     184.6,
+     185.33
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     106.4,
+     106.82
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     108.51,
+     108.94
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     118.53,
+     119
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.59,
+     9.63
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.8,
+     22.89
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.38,
+     40.54
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     41.58,
+     41.74
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.49,
+     4.51
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     41.26,
+     41.42
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.23,
+     37.38
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.29,
+     11.34
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.55,
+     15.61
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     22.75,
+     22.84
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.31,
+     19.39
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     491.81,
+     493.75
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     401.46,
+     403.05
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     393.62,
+     395.18
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-02",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     151.63,
+     152.23
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     169.22,
+     169.89
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     203.07,
+     203.87
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     183.78,
+     184.51
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     106.64,
+     107.06
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     108.51,
+     108.94
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     118.64,
+     119.11
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.62,
+     9.66
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.79,
+     22.88
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.4,
+     40.56
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     41.62,
+     41.78
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.49,
+     4.51
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     41.29,
+     41.45
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.37,
+     37.52
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.37,
+     11.41
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.43,
+     15.49
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     22.64,
+     22.73
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.33,
+     19.41
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     491.91,
+     493.85
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     401.67,
+     403.26
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     393.83,
+     395.39
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-01",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     151.63,
+     152.23
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     169.86,
+     170.54
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     203.66,
+     204.47
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     184.64,
+     185.38
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     106.61,
+     107.03
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     108.63,
+     109.06
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     118.73,
+     119.2
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.64,
+     9.68
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.79,
+     22.88
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.4,
+     40.56
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     41.6,
+     41.76
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.5,
+     4.52
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     41.29,
+     41.45
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.37,
+     37.52
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.36,
+     11.4
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.45,
+     15.51
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     22.73,
+     22.82
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.33,
+     19.41
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     491.91,
+     493.85
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     401.62,
+     403.2
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     393.83,
+     395.39
+    ]
+   ]
+  },
+  {
+   "date": "2026-10-31",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     151.63,
+     152.23
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     169.86,
+     170.54
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     203.66,
+     204.47
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     184.64,
+     185.38
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     106.61,
+     107.03
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     108.63,
+     109.06
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     118.73,
+     119.2
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.64,
+     9.68
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.79,
+     22.88
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.4,
+     40.56
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     41.6,
+     41.76
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.5,
+     4.52
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     41.29,
+     41.45
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.37,
+     37.52
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.36,
+     11.4
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.45,
+     15.51
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     22.73,
+     22.82
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.33,
+     19.41
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     491.91,
+     493.85
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     401.62,
+     403.2
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     393.83,
+     395.39
+    ]
+   ]
+  },
+  {
+   "date": "2026-10-30",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     152.12,
+     152.72
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     169.42,
+     170.09
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     202.52,
+     203.32
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     183.56,
+     184.29
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     106.97,
+     107.39
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     108.69,
+     109.12
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     118.73,
+     119.2
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.63,
+     9.67
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.84,
+     22.93
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.54,
+     40.7
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     41.73,
+     41.9
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.51,
+     4.52
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     41.42,
+     41.58
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.47,
+     37.62
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.37,
+     11.42
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.37,
+     15.43
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     22.67,
+     22.76
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.39,
+     19.46
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     493.5,
+     495.44
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     403.16,
+     404.75
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     395.1,
+     396.66
+    ]
+   ]
+  },
+  {
+   "date": "2026-10-29",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     152.06,
+     152.66
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     169.17,
+     169.83
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     202,
+     202.79
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     183.12,
+     183.84
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     106.87,
+     107.29
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     108.15,
+     108.58
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     118.58,
+     119.05
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.63,
+     9.67
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.81,
+     22.9
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.52,
+     40.68
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     41.72,
+     41.88
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.51,
+     4.52
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     41.4,
+     41.56
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.3,
+     37.44
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.35,
+     11.4
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.29,
+     15.35
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     22.63,
+     22.72
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.38,
+     19.46
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     493.14,
+     495.09
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     402.97,
+     404.56
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     394.95,
+     396.5
+    ]
+   ]
+  },
+  {
+   "date": "2026-10-28",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     151.89,
+     152.49
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     169.21,
+     169.88
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     202.24,
+     203.04
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     183.34,
+     184.07
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     106.71,
+     107.13
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     108.35,
+     108.77
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     118.5,
+     118.97
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.63,
+     9.67
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.78,
+     22.87
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.47,
+     40.63
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     41.67,
+     41.84
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.5,
+     4.52
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     41.36,
+     41.52
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.15,
+     37.29
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.44,
+     11.49
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.25,
+     15.31
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     22.64,
+     22.73
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.36,
+     19.44
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     492.91,
+     494.86
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     402.62,
+     404.21
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     394.5,
+     396.06
+    ]
+   ]
+  },
+  {
+   "date": "2026-10-27",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     152,
+     152.6
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     170.32,
+     170.99
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     202.85,
+     203.65
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     184.03,
+     184.76
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     106.98,
+     107.4
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     108.45,
+     108.88
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     118.76,
+     119.23
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.66,
+     9.7
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.79,
+     22.88
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.5,
+     40.66
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     41.7,
+     41.87
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.49,
+     4.51
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     41.39,
+     41.55
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.19,
+     37.33
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.48,
+     11.52
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.29,
+     15.35
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     22.79,
+     22.88
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.38,
+     19.45
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     493.51,
+     495.45
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     402.97,
+     404.56
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     394.79,
+     396.35
+    ]
+   ]
+  },
+  {
+   "date": "2026-10-26",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     151.61,
+     152.21
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     169.85,
+     170.52
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     202.76,
+     203.56
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     183.76,
+     184.49
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     106.67,
+     107.09
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     108.26,
+     108.69
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     118.6,
+     119.07
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.66,
+     9.7
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.73,
+     22.82
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.4,
+     40.56
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     41.63,
+     41.8
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.49,
+     4.51
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     41.28,
+     41.44
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.11,
+     37.26
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.45,
+     11.5
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.27,
+     15.33
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     22.72,
+     22.81
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.33,
+     19.41
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     492.24,
+     494.19
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     401.94,
+     403.53
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     393.78,
+     395.34
+    ]
+   ]
+  },
+  {
+   "date": "2026-10-25",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     151.61,
+     152.21
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     169.8,
+     170.47
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     202.88,
+     203.68
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     184.37,
+     185.1
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     106.38,
+     106.81
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     108.28,
+     108.71
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     118.63,
+     119.1
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.68,
+     9.72
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.73,
+     22.82
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.39,
+     40.55
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     41.61,
+     41.78
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.49,
+     4.51
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     41.28,
+     41.44
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.11,
+     37.26
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.44,
+     11.49
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.26,
+     15.32
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     22.72,
+     22.81
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.33,
+     19.41
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     492.24,
+     494.19
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     401.94,
+     403.53
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     393.78,
+     395.34
+    ]
+   ]
+  },
+  {
+   "date": "2026-10-24",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     151.61,
+     152.21
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     169.8,
+     170.47
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     202.88,
+     203.68
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     184.37,
+     185.1
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     106.38,
+     106.81
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     108.28,
+     108.71
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     118.63,
+     119.1
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.68,
+     9.72
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.73,
+     22.82
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.39,
+     40.55
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     41.61,
+     41.78
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.49,
+     4.51
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     41.28,
+     41.44
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.11,
+     37.26
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.44,
+     11.49
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.26,
+     15.32
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     22.72,
+     22.81
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.33,
+     19.41
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     492.24,
+     494.19
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     401.94,
+     403.53
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     393.78,
+     395.34
+    ]
+   ]
+  },
+  {
+   "date": "2026-10-23",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     151.42,
+     152.02
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     169.84,
+     170.51
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     202.72,
+     203.52
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     184.47,
+     185.2
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     106.21,
+     106.63
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     107.97,
+     108.4
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     118.57,
+     119.04
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.65,
+     9.69
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.69,
+     22.78
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.37,
+     40.53
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     41.54,
+     41.71
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.49,
+     4.51
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     41.23,
+     41.39
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.08,
+     37.23
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.45,
+     11.5
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.28,
+     15.34
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     22.72,
+     22.81
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.32,
+     19.39
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     491.62,
+     493.57
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     401.33,
+     402.92
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     393.29,
+     394.85
+    ]
+   ]
+  },
+  {
+   "date": "2026-10-22",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     150.84,
+     151.44
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     169.23,
+     169.9
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     202.04,
+     202.85
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     182.65,
+     183.37
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     105.97,
+     106.39
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     107.33,
+     107.76
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     118.03,
+     118.5
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.54,
+     9.58
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.59,
+     22.68
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.21,
+     40.37
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     41.38,
+     41.55
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.49,
+     4.5
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     41.07,
+     41.24
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     36.96,
+     37.11
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.39,
+     11.44
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.22,
+     15.28
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     22.64,
+     22.73
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.22,
+     19.3
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     489.74,
+     491.69
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     399.73,
+     401.33
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     391.79,
+     393.35
+    ]
+   ]
+  },
+  {
+   "date": "2026-10-21",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     151.59,
+     152.19
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     170.02,
+     170.69
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     202.38,
+     203.18
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     183.86,
+     184.58
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     105.95,
+     106.37
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     107.84,
+     108.27
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     118.57,
+     119.04
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.59,
+     9.63
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.7,
+     22.79
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.41,
+     40.57
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     41.59,
+     41.75
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.51,
+     4.52
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     41.28,
+     41.44
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.13,
+     37.28
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.42,
+     11.46
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.29,
+     15.35
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     22.75,
+     22.84
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.31,
+     19.39
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     492.18,
+     494.12
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     401.56,
+     403.15
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     393.74,
+     395.29
+    ]
+   ]
+  },
+  {
+   "date": "2026-10-20",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     151.59,
+     152.19
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     169.9,
+     170.57
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     202.02,
+     202.82
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     183.7,
+     184.43
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     105.82,
+     106.24
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     107.55,
+     107.98
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     118.46,
+     118.93
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.58,
+     9.62
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.69,
+     22.78
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.4,
+     40.56
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     41.59,
+     41.75
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.51,
+     4.53
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     41.27,
+     41.43
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.13,
+     37.28
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.4,
+     11.44
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.29,
+     15.35
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     22.73,
+     22.82
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.32,
+     19.39
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     492.18,
+     494.12
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     401.46,
+     403.05
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     393.74,
+     395.29
+    ]
+   ]
+  },
+  {
+   "date": "2026-10-19",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     151.64,
+     152.24
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     170.44,
+     171.11
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     202.12,
+     202.92
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     184.04,
+     184.77
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     105.34,
+     105.76
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     107.25,
+     107.67
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     118.5,
+     118.97
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.6,
+     9.63
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.68,
+     22.77
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.41,
+     40.57
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     41.62,
+     41.78
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.53,
+     4.55
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     41.29,
+     41.45
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.15,
+     37.3
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.36,
+     11.41
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.3,
+     15.36
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     22.8,
+     22.89
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.32,
+     19.4
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     492.1,
+     494.05
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     401.64,
+     403.23
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     393.87,
+     395.42
+    ]
+   ]
+  },
+  {
+   "date": "2026-10-18",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     151.64,
+     152.24
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     170.7,
+     171.38
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     202.19,
+     202.99
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     184.14,
+     184.87
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     105.56,
+     105.97
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     107.12,
+     107.55
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     118.55,
+     119.02
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.6,
+     9.64
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.68,
+     22.77
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.41,
+     40.57
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     41.6,
+     41.76
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.54,
+     4.56
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     41.28,
+     41.45
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.15,
+     37.3
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.4,
+     11.45
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.33,
+     15.39
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     22.84,
+     22.93
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.32,
+     19.4
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     492.1,
+     494.05
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     401.43,
+     403.02
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     393.87,
+     395.42
+    ]
+   ]
+  },
+  {
+   "date": "2026-10-17",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     151.64,
+     152.24
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     170.7,
+     171.38
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     202.19,
+     202.99
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     184.14,
+     184.87
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     105.56,
+     105.97
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     107.12,
+     107.55
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     118.55,
+     119.02
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.6,
+     9.64
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.68,
+     22.77
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.41,
+     40.57
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     41.6,
+     41.76
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.54,
+     4.56
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     41.28,
+     41.45
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.15,
+     37.3
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.4,
+     11.45
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.33,
+     15.39
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     22.84,
+     22.93
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.32,
+     19.4
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     492.1,
+     494.05
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     401.43,
+     403.02
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     393.87,
+     395.42
+    ]
+   ]
+  },
+  {
+   "date": "2026-10-16",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     151.8,
+     152.4
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     170.27,
+     170.95
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     201.3,
+     202.1
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     182.99,
+     183.71
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     104.96,
+     105.38
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     106.88,
+     107.3
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     118.39,
+     118.85
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.63,
+     9.66
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.69,
+     22.78
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.45,
+     40.61
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     41.64,
+     41.81
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.53,
+     4.55
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     41.33,
+     41.49
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.18,
+     37.33
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.29,
+     11.33
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.22,
+     15.28
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     22.78,
+     22.87
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.34,
+     19.42
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     492.62,
+     494.56
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     401.96,
+     403.55
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     394.28,
+     395.84
+    ]
+   ]
+  },
+  {
+   "date": "2026-10-15",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     151.95,
+     152.55
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     170.07,
+     170.74
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     201.57,
+     202.37
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     182.3,
+     183.02
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     106.52,
+     106.95
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     106.91,
+     107.33
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     118.53,
+     119
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.59,
+     9.63
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.7,
+     22.79
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.46,
+     40.62
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     41.68,
+     41.85
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.53,
+     4.54
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     41.37,
+     41.54
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.22,
+     37.37
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.38,
+     11.42
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.25,
+     15.31
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     22.75,
+     22.84
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.36,
+     19.44
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     493.1,
+     495.05
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     402.2,
+     403.79
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     394.67,
+     396.23
+    ]
+   ]
+  },
+  {
+   "date": "2026-10-14",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     152.16,
+     152.76
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     170.13,
+     170.8
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     201.45,
+     202.25
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     182.73,
+     183.45
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     106.1,
+     106.52
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     106.72,
+     107.14
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     118.88,
+     119.34
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.63,
+     9.66
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.73,
+     22.82
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.51,
+     40.67
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     41.74,
+     41.91
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.53,
+     4.55
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     41.43,
+     41.59
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.24,
+     37.39
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.36,
+     11.41
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.22,
+     15.28
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     22.76,
+     22.85
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.39,
+     19.46
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     493.55,
+     495.49
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     402.81,
+     404.39
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     395.22,
+     396.77
+    ]
+   ]
+  },
+  {
+   "date": "2026-10-13",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     152.94,
+     153.54
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     171.03,
+     171.7
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     202.42,
+     203.22
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     183.59,
+     184.31
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     106.61,
+     107.03
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     107.22,
+     107.65
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     119.41,
+     119.88
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.64,
+     9.68
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.85,
+     22.94
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.72,
+     40.88
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     41.96,
+     42.12
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.55,
+     4.57
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     41.64,
+     41.8
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.38,
+     37.53
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.48,
+     11.52
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.26,
+     15.32
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     22.88,
+     22.97
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.49,
+     19.57
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     496.32,
+     498.26
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     404.82,
+     406.41
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     397.22,
+     398.78
+    ]
+   ]
+  },
+  {
+   "date": "2026-10-12",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     154.48,
+     155.08
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     173.05,
+     173.72
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     204.42,
+     205.21
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     186.06,
+     186.79
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     107.9,
+     108.32
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     108.35,
+     108.77
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     120.62,
+     121.09
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.76,
+     9.79
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     23.08,
+     23.17
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     41.12,
+     41.28
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     42.42,
+     42.58
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.61,
+     4.63
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     42.06,
+     42.22
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.82,
+     37.96
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.52,
+     11.57
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.45,
+     15.51
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     23.15,
+     23.24
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.68,
+     19.76
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     501.31,
+     503.26
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     409.06,
+     410.64
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     401.24,
+     402.8
+    ]
+   ]
+  },
+  {
+   "date": "2026-10-11",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     154.48,
+     155.08
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     173.32,
+     173.99
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     204.55,
+     205.35
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     185.92,
+     186.64
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     107.83,
+     108.25
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     108.57,
+     108.99
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     120.68,
+     121.15
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.76,
+     9.8
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     23.08,
+     23.17
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     41.15,
+     41.31
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     42.42,
+     42.58
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.61,
+     4.62
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     42.06,
+     42.23
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.82,
+     37.96
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.52,
+     11.56
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.51,
+     15.57
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     23.19,
+     23.28
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.69,
+     19.76
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     501.31,
+     503.26
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     409.11,
+     410.7
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     401.24,
+     402.8
+    ]
+   ]
+  },
+  {
+   "date": "2026-10-10",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     154.48,
+     155.08
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     173.32,
+     173.99
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     204.55,
+     205.35
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     185.92,
+     186.64
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     107.83,
+     108.25
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     108.57,
+     108.99
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     120.68,
+     121.15
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.76,
+     9.8
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     23.08,
+     23.17
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     41.15,
+     41.31
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     42.42,
+     42.58
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.61,
+     4.62
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     42.06,
+     42.23
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.82,
+     37.96
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.52,
+     11.56
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.51,
+     15.57
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     23.19,
+     23.28
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.69,
+     19.76
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     501.31,
+     503.26
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     409.11,
+     410.7
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     401.24,
+     402.8
+    ]
+   ]
+  },
+  {
+   "date": "2026-10-09",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     154.56,
+     155.16
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     172.83,
+     173.5
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     203.87,
+     204.66
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     185.28,
+     186
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     107.44,
+     107.86
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     108.36,
+     108.78
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     120.55,
+     121.02
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.77,
+     9.8
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     23.06,
+     23.15
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     41.17,
+     41.33
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     42.4,
+     42.57
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.59,
+     4.61
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     42.08,
+     42.25
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.78,
+     37.92
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.5,
+     11.54
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.43,
+     15.49
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     23.12,
+     23.21
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.7,
+     19.77
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     501.57,
+     503.52
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     409.81,
+     411.4
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     401.46,
+     403.02
+    ]
+   ]
+  },
+  {
+   "date": "2026-10-08",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     154.55,
+     155.15
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     173.02,
+     173.69
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     204.42,
+     205.21
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     185.5,
+     186.22
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     107.68,
+     108.1
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     108.67,
+     109.09
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     120.76,
+     121.23
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.76,
+     9.8
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     23.05,
+     23.14
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     41.17,
+     41.33
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     42.4,
+     42.56
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.59,
+     4.6
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     42.08,
+     42.24
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.81,
+     37.95
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.55,
+     11.6
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.4,
+     15.46
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     23.15,
+     23.24
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.69,
+     19.77
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     501.54,
+     503.49
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     409.92,
+     411.51
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     401.43,
+     402.99
+    ]
+   ]
+  },
+  {
+   "date": "2026-10-07",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     153.98,
+     154.58
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     173.17,
+     173.84
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     203.95,
+     204.75
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     185.24,
+     185.96
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     107.32,
+     107.74
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     107.91,
+     108.33
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     120.44,
+     120.91
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.73,
+     9.77
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.97,
+     23.06
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     41.02,
+     41.18
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     42.24,
+     42.41
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.58,
+     4.6
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     41.93,
+     42.09
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.69,
+     37.84
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.5,
+     11.55
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.39,
+     15.45
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     23.17,
+     23.26
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.62,
+     19.7
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     499.69,
+     501.64
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     408.41,
+     410
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     399.95,
+     401.51
+    ]
+   ]
+  },
+  {
+   "date": "2026-10-06",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     153.78,
+     154.38
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     172.32,
+     172.99
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     203.32,
+     204.11
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     185.5,
+     186.22
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     107.03,
+     107.45
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     107.95,
+     108.37
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     120.12,
+     120.59
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.74,
+     9.77
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.94,
+     23.03
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.96,
+     41.12
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     42.19,
+     42.35
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.56,
+     4.58
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     41.87,
+     42.03
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.63,
+     37.77
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.44,
+     11.48
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.33,
+     15.39
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     23.06,
+     23.15
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.6,
+     19.67
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     498.8,
+     500.75
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     407.88,
+     409.47
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     399.43,
+     400.99
+    ]
+   ]
+  },
+  {
+   "date": "2026-10-05",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     153.81,
+     154.41
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     173.09,
+     173.77
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     203.68,
+     204.48
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     185.59,
+     186.32
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     106.97,
+     107.39
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     107.93,
+     108.35
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     120.22,
+     120.69
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.74,
+     9.78
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.94,
+     23.03
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.97,
+     41.13
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     42.22,
+     42.38
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.58,
+     4.6
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     41.88,
+     42.04
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.66,
+     37.8
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.45,
+     11.5
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.31,
+     15.37
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     23.16,
+     23.25
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.6,
+     19.68
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     499.46,
+     501.41
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     407.96,
+     409.55
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     399.51,
+     401.07
+    ]
+   ]
+  },
+  {
+   "date": "2026-10-04",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     153.81,
+     154.41
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     173.01,
+     173.69
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     203.18,
+     203.98
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     185.69,
+     186.42
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     106.72,
+     107.14
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     108.04,
+     108.46
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     120.23,
+     120.69
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.76,
+     9.8
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.94,
+     23.03
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.97,
+     41.13
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     42.2,
+     42.36
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.58,
+     4.6
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     41.88,
+     42.04
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.66,
+     37.8
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.4,
+     11.45
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.31,
+     15.37
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     23.14,
+     23.24
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.6,
+     19.68
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     499.46,
+     501.41
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     407.96,
+     409.55
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     399.51,
+     401.07
+    ]
+   ]
+  },
+  {
+   "date": "2026-10-03",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     153.81,
+     154.41
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     173.01,
+     173.69
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     203.18,
+     203.98
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     185.69,
+     186.42
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     106.72,
+     107.14
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     108.04,
+     108.46
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     120.23,
+     120.69
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.76,
+     9.8
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.94,
+     23.03
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.97,
+     41.13
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     42.2,
+     42.36
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.58,
+     4.6
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     41.88,
+     42.04
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.66,
+     37.8
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.4,
+     11.45
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.31,
+     15.37
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     23.14,
+     23.24
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.6,
+     19.68
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     499.46,
+     501.41
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     407.96,
+     409.55
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     399.51,
+     401.07
+    ]
+   ]
+  },
+  {
+   "date": "2026-10-02",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     153.81,
+     154.41
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     173.31,
+     173.99
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     202.94,
+     203.74
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     183.76,
+     184.48
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     106.61,
+     107.03
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     107.88,
+     108.3
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     120.01,
+     120.48
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.71,
+     9.75
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.94,
+     23.03
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.96,
+     41.12
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     42.2,
+     42.36
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.56,
+     4.58
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     41.88,
+     42.04
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.66,
+     37.8
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.26,
+     11.3
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.29,
+     15.35
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     23.18,
+     23.27
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.6,
+     19.68
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     499.46,
+     501.41
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     407.97,
+     409.56
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     399.51,
+     401.07
+    ]
+   ]
+  },
+  {
+   "date": "2026-10-01",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     153.04,
+     153.64
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     173.88,
+     174.56
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     203.28,
+     204.07
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     183.63,
+     184.35
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     106.7,
+     107.12
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     107.93,
+     108.35
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     119.88,
+     120.35
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.75,
+     9.79
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.83,
+     22.92
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.76,
+     40.92
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     41.99,
+     42.15
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.56,
+     4.58
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     41.67,
+     41.83
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.53,
+     37.68
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.3,
+     11.34
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.34,
+     15.4
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     23.26,
+     23.35
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.5,
+     19.58
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     497.13,
+     499.07
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     405.94,
+     407.53
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     397.51,
+     399.07
+    ]
+   ]
+  },
+  {
+   "date": "2026-09-30",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     153.28,
+     153.88
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     173.76,
+     174.44
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     202.71,
+     203.5
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     183.65,
+     184.36
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     107.04,
+     107.45
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     107.94,
+     108.37
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     119.82,
+     120.29
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.72,
+     9.76
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.86,
+     22.95
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.82,
+     40.98
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     42.05,
+     42.22
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.56,
+     4.58
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     41.73,
+     41.9
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.56,
+     37.71
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.29,
+     11.34
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.32,
+     15.38
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     23.24,
+     23.34
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.54,
+     19.61
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     498.15,
+     500.1
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     406.58,
+     408.17
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     398.12,
+     399.68
+    ]
+   ]
+  },
+  {
+   "date": "2026-09-29",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     153.28,
+     153.88
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     174.32,
+     175
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     203.16,
+     203.96
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     184.32,
+     185.04
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     107.5,
+     107.92
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     108.23,
+     108.65
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     119.87,
+     120.34
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.76,
+     9.8
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.84,
+     22.93
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.83,
+     40.99
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     42.05,
+     42.22
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.56,
+     4.58
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     41.73,
+     41.89
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.53,
+     37.67
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.27,
+     11.32
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.38,
+     15.44
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     23.32,
+     23.41
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.54,
+     19.62
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     498.15,
+     500.1
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     406.61,
+     408.2
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     398.12,
+     399.68
+    ]
+   ]
+  },
+  {
+   "date": "2026-09-28",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     153.01,
+     153.61
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     174.3,
+     174.98
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     202.78,
+     203.58
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     184.68,
+     185.41
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     107.47,
+     107.89
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     108.18,
+     108.61
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     119.76,
+     120.23
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.73,
+     9.77
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.79,
+     22.88
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.75,
+     40.91
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     42.01,
+     42.18
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.58,
+     4.6
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     41.66,
+     41.82
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.56,
+     37.7
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.3,
+     11.34
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.43,
+     15.49
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     23.31,
+     23.41
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.51,
+     19.58
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     497.27,
+     499.22
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     405.89,
+     407.48
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     397.42,
+     398.98
+    ]
+   ]
+  },
+  {
+   "date": "2026-09-27",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     153.01,
+     153.61
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     174.32,
+     175
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     202.64,
+     203.43
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     184.46,
+     185.18
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     107.55,
+     107.97
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     108.18,
+     108.6
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     119.73,
+     120.2
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.68,
+     9.72
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.79,
+     22.88
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.75,
+     40.91
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     42,
+     42.16
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.59,
+     4.6
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     41.66,
+     41.82
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.56,
+     37.7
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.29,
+     11.33
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.44,
+     15.51
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     23.32,
+     23.41
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.51,
+     19.58
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     497.27,
+     499.22
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     405.89,
+     407.48
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     397.42,
+     398.98
+    ]
+   ]
+  },
+  {
+   "date": "2026-09-26",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     153.01,
+     153.61
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     174.32,
+     175
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     202.64,
+     203.43
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     184.46,
+     185.18
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     107.55,
+     107.97
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     108.18,
+     108.6
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     119.73,
+     120.2
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.68,
+     9.72
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.79,
+     22.88
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.75,
+     40.91
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     42,
+     42.16
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.59,
+     4.6
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     41.66,
+     41.82
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.56,
+     37.7
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.29,
+     11.33
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.44,
+     15.51
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     23.32,
+     23.41
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.51,
+     19.58
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     497.27,
+     499.22
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     405.89,
+     407.48
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     397.42,
+     398.98
+    ]
+   ]
+  },
+  {
+   "date": "2026-09-25",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     153.24,
+     153.84
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     174.29,
+     174.97
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     202.69,
+     203.48
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     185.25,
+     185.98
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     107.73,
+     108.15
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     108.65,
+     109.07
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     119.73,
+     120.2
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.65,
+     9.69
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.83,
+     22.92
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.81,
+     40.97
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     42.04,
+     42.21
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.58,
+     4.59
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     41.72,
+     41.89
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.49,
+     37.64
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.18,
+     11.23
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.5,
+     15.56
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     23.31,
+     23.41
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.54,
+     19.62
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     498.02,
+     499.97
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     406.52,
+     408.11
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     398.02,
+     399.58
+    ]
+   ]
+  },
+  {
+   "date": "2026-09-24",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     152.89,
+     153.49
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     174.47,
+     175.16
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     203.13,
+     203.93
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     185.79,
+     186.52
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     108.28,
+     108.7
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     108.56,
+     108.98
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     119.65,
+     120.12
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.69,
+     9.73
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.8,
+     22.89
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.71,
+     40.87
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     41.95,
+     42.11
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.6,
+     4.62
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     41.63,
+     41.79
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.47,
+     37.62
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.21,
+     11.25
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.49,
+     15.55
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     23.34,
+     23.43
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.49,
+     19.57
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     497.2,
+     499.15
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     405.53,
+     407.12
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     397.11,
+     398.67
+    ]
+   ]
+  },
+  {
+   "date": "2026-09-23",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     152.65,
+     153.25
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     175.08,
+     175.77
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     204.15,
+     204.95
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     186.47,
+     187.2
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     108.67,
+     109.1
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     108.8,
+     109.23
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     119.79,
+     120.26
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.73,
+     9.77
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.79,
+     22.88
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.65,
+     40.81
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     41.88,
+     42.04
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.61,
+     4.63
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     41.56,
+     41.72
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.45,
+     37.6
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.27,
+     11.31
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.57,
+     15.63
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     23.42,
+     23.51
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.46,
+     19.54
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     496.67,
+     498.62
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     404.93,
+     406.53
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     396.49,
+     398.05
+    ]
+   ]
+  },
+  {
+   "date": "2026-09-22",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     153.01,
+     153.61
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     175.66,
+     176.34
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     204.78,
+     205.58
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     185.97,
+     186.7
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     109.07,
+     109.5
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     109.13,
+     109.55
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     119.96,
+     120.43
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.73,
+     9.77
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.85,
+     22.94
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.73,
+     40.89
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     41.98,
+     42.14
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.6,
+     4.62
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     41.66,
+     41.82
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.53,
+     37.67
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.15,
+     11.19
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.57,
+     15.63
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     23.5,
+     23.59
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.5,
+     19.58
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     497.84,
+     499.79
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     405.86,
+     407.45
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     397.42,
+     398.98
+    ]
+   ]
+  },
+  {
+   "date": "2026-09-21",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     153.1,
+     153.7
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     175.82,
+     176.51
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     205.08,
+     205.88
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     186.22,
+     186.95
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     108.99,
+     109.42
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     109.44,
+     109.87
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     119.97,
+     120.45
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.76,
+     9.8
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.86,
+     22.95
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.76,
+     40.92
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     42.01,
+     42.17
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.59,
+     4.61
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     41.68,
+     41.85
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.52,
+     37.67
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.04,
+     11.09
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.57,
+     15.64
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     23.52,
+     23.62
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.52,
+     19.59
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     498.13,
+     500.08
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     406.1,
+     407.69
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     397.66,
+     399.22
+    ]
+   ]
+  },
+  {
+   "date": "2026-09-20",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     153.1,
+     153.7
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     175.83,
+     176.52
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     204.69,
+     205.5
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     185.65,
+     186.38
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     109.08,
+     109.51
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     109.37,
+     109.8
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     119.85,
+     120.32
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.7,
+     9.73
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.86,
+     22.95
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.76,
+     40.92
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     41.99,
+     42.16
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.59,
+     4.61
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     41.69,
+     41.85
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.52,
+     37.67
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.04,
+     11.09
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.59,
+     15.65
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     23.52,
+     23.61
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.51,
+     19.59
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     498.13,
+     500.08
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     406.11,
+     407.7
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     397.66,
+     399.22
+    ]
+   ]
+  },
+  {
+   "date": "2026-09-19",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     153.1,
+     153.7
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     175.83,
+     176.52
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     204.69,
+     205.5
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     185.65,
+     186.38
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     109.08,
+     109.51
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     109.37,
+     109.8
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     119.85,
+     120.32
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.7,
+     9.73
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.86,
+     22.95
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.76,
+     40.92
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     41.99,
+     42.16
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.59,
+     4.61
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     41.69,
+     41.85
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.52,
+     37.67
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.04,
+     11.09
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.59,
+     15.65
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     23.52,
+     23.61
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.51,
+     19.59
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     498.13,
+     500.08
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     406.11,
+     407.7
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     397.66,
+     399.22
+    ]
+   ]
+  },
+  {
+   "date": "2026-09-18",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     153.2,
+     153.8
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     175.79,
+     176.48
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     205.23,
+     206.04
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     185.47,
+     186.2
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     108.93,
+     109.36
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     109.48,
+     109.91
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     120.06,
+     120.53
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.84,
+     9.88
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.84,
+     22.93
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.78,
+     40.94
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     42.03,
+     42.19
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.59,
+     4.61
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     41.71,
+     41.88
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.37,
+     37.52
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.05,
+     11.09
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.59,
+     15.66
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     23.52,
+     23.61
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.53,
+     19.6
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     498.45,
+     500.41
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     406.38,
+     407.97
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     397.92,
+     399.48
+    ]
+   ]
+  },
+  {
+   "date": "2026-09-17",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     153.24,
+     153.84
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     176.82,
+     177.52
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     206.38,
+     207.19
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     187.05,
+     187.78
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     109.27,
+     109.7
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     110.02,
+     110.45
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     120.34,
+     120.81
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.88,
+     9.92
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.85,
+     22.94
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     40.8,
+     40.96
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     42.04,
+     42.21
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.6,
+     4.62
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     41.73,
+     41.89
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     37.49,
+     37.64
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.2,
+     11.24
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     15.65,
+     15.71
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     23.65,
+     23.75
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.53,
+     19.61
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     499.15,
+     501.11
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     406.49,
+     408.08
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     398.02,
+     399.58
     ]
    ]
   }
