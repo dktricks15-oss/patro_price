@@ -1,0 +1,165 @@
+{
+ "live": false,
+ "updated": "2026-12-15T00:00:00Z",
+ "days": [
+  {
+   "date": "2026-12-15",
+   "rates": [
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     147.2,
+     147.8
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     158.33,
+     158.97
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     189.7,
+     190.48
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     170.16,
+     170.86
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     95.65,
+     96.04
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     102.29,
+     102.7
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     113.32,
+     113.78
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.09,
+     9.13
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     21.99,
+     22.08
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     39.21,
+     39.37
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     40.37,
+     40.54
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.32,
+     4.34
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     40.08,
+     40.24
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     35.27,
+     35.41
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.09,
+     11.14
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     14.04,
+     14.1
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     21.18,
+     21.27
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     18.79,
+     18.87
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     475.22,
+     477.16
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     390.42,
+     392.01
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     382.33,
+     383.89
+    ],
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ]
+   ]
+  }
+ ]
+}

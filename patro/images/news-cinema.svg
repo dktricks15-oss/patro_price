@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2B1B3D"/><stop offset="1" stop-color="#6B2C4C"/></linearGradient></defs>
+<rect width="800" height="500" fill="url(#s)"/>
+<polygon points="400,0 250,500 550,500" fill="#F7BE1D" opacity=".1"/>
+<g transform="translate(400,270) rotate(-6)">
+<rect x="-150" y="-20" width="300" height="170" rx="10" fill="#2A2A2E"/>
+<g transform="rotate(-12,-150,-20)"><rect x="-150" y="-70" width="300" height="46" rx="8" fill="#EFE3D2"/><polygon points="-150,-70 -120,-70 -120,-24 -150,-24" fill="#2A2A2E"/><polygon points="-90,-70 -60,-70 -60,-24 -90,-24" fill="#2A2A2E"/><polygon points="-30,-70 0,-70 0,-24 -30,-24" fill="#2A2A2E"/><polygon points="30,-70 60,-70 60,-24 30,-24" fill="#2A2A2E"/><polygon points="90,-70 120,-70 120,-24 90,-24" fill="#2A2A2E"/></g>
+<g fill="#EFE3D2"><rect x="-120" y="30" width="110" 
+ height="10"/><rect x="-120" y="55" width="180" height="8"/><rect x="-120" y="78" width="140" height="8"/></g>
+<circle cx="100" cy="100" r="26" fill="#F7BE1D"/><polygon points="92,86 118,100 92,114" fill="#2A2A2E"/></g>
+<g fill="#F7BE1D"><polygon points="120,130 126,146 142,152 126,158 120,174 114,158 98,152 114,146"/><polygon points="670,110 675,124 689,129 675,134 670,148 665,134 651,129 665,124"/></g>
+</svg>

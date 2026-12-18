@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BCD3E6"/><stop offset="1" stop-color="#F3E7D3"/></linearGradient></defs>
+<rect width="800" height="500" fill="url(#s)"/>
+<circle cx="610" cy="120" r="40" fill="#FFF3D6" opacity=".9"/>
+<polygon points="0,500 0,260 120,160 220,230 340,130 460,240 580,170 700,250 800,190 800,500" fill="#8FA3BF"/>
+<polygon points="340,130 315,172 340,162 362,176" fill="#FFFFFF"/><polygon points="120,160 98,195 120,188 140,198" fill="#FFFFFF"/>
+<path d="M0,270 Q200,242 400,266 T800,256 V500 H0 Z" fill="#5E8C4A"/><path d="M0,328 Q200,300 400,324 T800,314 V500 H0 Z" fill="#6F9D55"/><path d="M0,386 Q200,358 400,382 T800,372 V500 H0 Z" fill="#82AE62"/><path d="M0,444 Q200,416 400,440 T800,430 V500 H0 Z" fill="#97BD74"/>
+<g fill="#FFFFFF" opacity=".45"><ellipse cx="200" cy="260" rx="240" ry="26"/><ellipse cx="600" cy="310" rx="260" ry="28"/></g>
+<g transform="translate(130,395)"><rect x="-4" y="0" width="8" height="40" fill="#6B4A2B"/><path d="M-26,0 L0,-34 L26,0Z" fill="#B98A5E"/></g>
+</svg>
