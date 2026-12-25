@@ -1,7 +1,166 @@
 {
  "live": true,
- "updated": "2026-12-24T02:00:14.323Z",
+ "updated": "2026-12-25T01:27:27.587Z",
  "days": [
+  {
+   "date": "2026-12-25",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     148.4,
+     149
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     158.53,
+     159.17
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     189.5,
+     190.27
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     171.51,
+     172.2
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     96.69,
+     97.08
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     103.32,
+     103.74
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     114.19,
+     114.66
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.16,
+     9.2
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.22,
+     22.31
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     39.55,
+     39.71
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     40.71,
+     40.88
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.37,
+     4.39
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     40.4,
+     40.57
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     35.68,
+     35.83
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.11,
+     11.16
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     14.12,
+     14.18
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     21.21,
+     21.29
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     18.93,
+     19.01
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     478.56,
+     480.49
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     393.6,
+     395.19
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     385.45,
+     387.01
+    ]
+   ]
+  },
   {
    "date": "2026-12-24",
    "rates": [
