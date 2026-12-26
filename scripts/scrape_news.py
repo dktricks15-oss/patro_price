@@ -12,8 +12,20 @@ import os
 import re
 import sys
 import time
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
+
+MAX_FEED_BYTES = 2 * 1024 * 1024
+ALLOWED_OG_DOMAINS = (
+    "onlinekhabar.com",
+    "ratopati.com",
+    "setopati.com",
+    "nepalkhabar.com",
+    "bbc.co.uk",
+    "bbc.com",
+    "technologykhabar.com",
+)
 
 FEEDS = [
     ("अनलाइन खबर", "https://www.onlinekhabar.com/feed", ""),
@@ -90,12 +102,22 @@ def extract_img(el: ET.Element) -> str:
     return ""
 
 
+def is_allowed_og_url(page_url: str) -> bool:
+    parsed = urllib.parse.urlparse(page_url)
+    host = (parsed.hostname or "").lower()
+    if parsed.scheme not in ("https", "http") or not host:
+        return False
+    return any(host == d or host.endswith("." + d) for d in ALLOWED_OG_DOMAINS)
+
+
 def fetch_og_image(page_url: str) -> str:
-    if not page_url.startswith(("https://", "http://")):
+    if not is_allowed_og_url(page_url):
         return ""
     try:
         req = urllib.request.Request(page_url, headers={"User-Agent": UA})
         with urllib.request.urlopen(req, timeout=8) as resp:
+            if not is_allowed_og_url(resp.geturl()):
+                return ""
             chunk = resp.read(32768).decode("utf-8", "ignore")
         m = OG_IMG_RE.search(chunk)
         if m:
@@ -119,6 +141,11 @@ def parse_ts(pub_date: str, fallback: float) -> float:
 
 
 def parse_feed(xml_bytes: bytes, source: str, default_cat: str, now: float) -> list[dict]:
+    if len(xml_bytes) > MAX_FEED_BYTES:
+        raise ValueError("feed exceeds max size")
+    head = xml_bytes[:4096].upper()
+    if b"<!DOCTYPE" in head or b"<!ENTITY" in head:
+        raise ValueError("disallowed XML declaration")
     root = ET.fromstring(xml_bytes)
     items = []
     for idx, el in enumerate(root.findall(".//item")):
@@ -162,7 +189,7 @@ def fetch_all(now: float | None = None, limit: int = 60, with_og: bool = True) -
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA})
             with urllib.request.urlopen(req, timeout=12) as resp:
-                collected.extend(parse_feed(resp.read(), source, default_cat, now))
+                collected.extend(parse_feed(resp.read(MAX_FEED_BYTES + 1), source, default_cat, now))
         except Exception as exc:
             print(f"warn: failed {source} ({url}): {exc}", file=sys.stderr)
 
@@ -210,6 +237,14 @@ def self_test() -> None:
     assert parsed[0]["cat"] == "sports" and parsed[0]["img"] == "news-sports"
     assert parsed[0]["imgUrl"] == "https://cdn.example.com/pic.jpg"
     assert parsed[1]["cat"] == "politics" and parsed[1]["imgUrl"] == ""
+    assert is_allowed_og_url("https://www.onlinekhabar.com/2026/12/test")
+    assert not is_allowed_og_url("http://169.254.169.254/latest/meta-data/")
+    assert not is_allowed_og_url("https://evil.example.com/a")
+    try:
+        parse_feed(b"<!DOCTYPE x [<!ENTITY e 'a'>]><rss/>", "test", "", now)
+        raise AssertionError("doctype should be rejected")
+    except ValueError:
+        pass
     print("self-test passed")
 
 
