@@ -110,8 +110,12 @@ async function petrol() {
   console.log(`petrol: ktm petrol ${prices.ktm.petrol}, history ${history.length}`);
 }
 
+const ALL = [['gold', gold], ['forex', forex], ['petrol', petrol]];
+const wanted = process.argv.slice(2);
+const jobs = wanted.length ? ALL.filter(([n]) => wanted.includes(n)) : ALL;
+if (!jobs.length) throw new Error(`Unknown targets: ${wanted.join(', ')}`);
 let failed = 0;
-for (const [name, fn] of [['gold', gold], ['forex', forex], ['petrol', petrol]]) {
+for (const [name, fn] of jobs) {
   try { await fn(); } catch (e) { failed++; console.error(`::warning::${name} not updated: ${e.message}`); }
 }
-if (failed === 3) process.exit(1); // nothing worked -> mark the run as failed
+if (failed === jobs.length) process.exit(1); // nothing worked -> mark the run as failed

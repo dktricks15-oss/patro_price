@@ -2,7 +2,10 @@ name: Scrape Nepali News
 
 on:
   schedule:
-    - cron: '*/30 * * * *'
+    # 05:00 AM - 10:00 PM NPT (UTC+05:45), every 30 min; stops after 10:00 PM NPT
+    - cron: '15,45 23 * * *'
+    - cron: '15,45 0-15 * * *'
+    - cron: '15 16 * * *'
   workflow_dispatch:
 
 permissions:

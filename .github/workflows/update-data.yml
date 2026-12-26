@@ -2,7 +2,12 @@ name: Update prices
 
 on:
   schedule:
-    - cron: '*/5 * * * *'       # backup schedule (GitHub often delays this)
+    # All times converted from NPT (UTC+05:45) to UTC; GitHub may still delay crons
+    - cron: '15 23 * * *'     # 05:00 AM NPT: petrol
+    - cron: '15 0-2 * * *'    # 06:00-08:00 AM NPT: forex, petrol
+    - cron: '15 3-6 * * *'    # 09:00 AM-12:00 PM NPT: gold, forex, petrol
+    - cron: '45 3-5 * * *'    # 09:30, 10:30, 11:30 AM NPT: gold
+    - cron: '15 7-11 * * *'   # 01:00-05:00 PM NPT: forex
   workflow_dispatch:            # lets cron-job.org (or the "Run workflow" button) start it right now
 
 permissions:
@@ -22,7 +27,17 @@ jobs:
         with:
           node-version: 20
       - name: Fetch Fenegosida, NRB and NOC
-        run: node scripts/fetch-gold-forex-petrol.mjs
+        env:
+          SCHED: ${{ github.event.schedule }}
+        run: |
+          case "$SCHED" in
+            '15 23 * * *')  TARGETS="petrol" ;;
+            '15 0-2 * * *') TARGETS="forex petrol" ;;
+            '45 3-5 * * *') TARGETS="gold" ;;
+            '15 7-11 * * *') TARGETS="forex" ;;
+            *)              TARGETS="gold forex petrol" ;;
+          esac
+          node scripts/fetch-gold-forex-petrol.mjs $TARGETS
       - name: Commit if changed
         run: |
           git config user.name  "price-bot"
