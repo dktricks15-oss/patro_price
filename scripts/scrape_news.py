@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+import concurrent.futures
 import email.utils
 import html
 import json
@@ -47,6 +48,13 @@ CAT_IMG = {
 }
 
 NP_DIGITS = str.maketrans("0123456789", "०१२३४५६७८९")
+IMG_URL_RE = re.compile(r"https?://[^\s\"'<>]+\.(?:jpg|jpeg|png|webp)(?:\?[^\s\"'<>]*)?", re.I)
+OG_IMG_RE = re.compile(
+    r"""<meta[^>]+(?:property|name)=["'](?:og:image|twitter:image)["'][^>]+content=["'](https?://[^"']+)["']"""
+    r"""|<meta[^>]+content=["'](https?://[^"']+)["'][^>]+(?:property|name)=["'](?:og:image|twitter:image)["']""",
+    re.I,
+)
+UA = "Mozilla/5.0 (NepaliPatro-NewsBot)"
 
 
 def to_np(n: int) -> str:
@@ -69,6 +77,35 @@ def classify(cats: list[str], title: str, default_cat: str) -> str:
         if any(k in haystack for k in keywords):
             return cat
     return default_cat or "politics"
+
+
+def extract_img(el: ET.Element) -> str:
+    raw = html.unescape(ET.tostring(el, encoding="unicode"))
+    m = IMG_URL_RE.search(raw)
+    if m:
+        url = m.group(0).strip()
+        if url.startswith("http://"):
+            url = "https://" + url[7:]
+        return url
+    return ""
+
+
+def fetch_og_image(page_url: str) -> str:
+    if not page_url.startswith(("https://", "http://")):
+        return ""
+    try:
+        req = urllib.request.Request(page_url, headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=8) as resp:
+            chunk = resp.read(32768).decode("utf-8", "ignore")
+        m = OG_IMG_RE.search(chunk)
+        if m:
+            url = html.unescape((m.group(1) or m.group(2) or "").strip())
+            if url.startswith("http://"):
+                url = "https://" + url[7:]
+            return url
+    except Exception:
+        return ""
+    return ""
 
 
 def parse_ts(pub_date: str, fallback: float) -> float:
@@ -99,6 +136,7 @@ def parse_feed(xml_bytes: bytes, source: str, default_cat: str, now: float) -> l
             "s": source,
             "ago": nepali_ago(ts, now),
             "img": CAT_IMG[cat],
+            "imgUrl": extract_img(el),
             "cat": cat,
             "ts": int(ts),
             "url": link,
@@ -106,12 +144,23 @@ def parse_feed(xml_bytes: bytes, source: str, default_cat: str, now: float) -> l
     return items
 
 
-def fetch_all(now: float | None = None, limit: int = 60) -> list[dict]:
+def fill_missing_images(items: list[dict]) -> None:
+    missing = [it for it in items if not it.get("imgUrl") and it.get("url")]
+    if not missing:
+        return
+    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
+        results = list(pool.map(lambda it: fetch_og_image(it["url"]), missing))
+    for it, img_url in zip(missing, results):
+        if img_url:
+            it["imgUrl"] = img_url
+
+
+def fetch_all(now: float | None = None, limit: int = 60, with_og: bool = True) -> list[dict]:
     now = now or time.time()
     collected: list[dict] = []
     for source, url, default_cat in FEEDS:
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (NepaliPatro-NewsBot)"})
+            req = urllib.request.Request(url, headers={"User-Agent": UA})
             with urllib.request.urlopen(req, timeout=12) as resp:
                 collected.extend(parse_feed(resp.read(), source, default_cat, now))
         except Exception as exc:
@@ -128,6 +177,11 @@ def fetch_all(now: float | None = None, limit: int = 60) -> list[dict]:
         out.append(item)
         if len(out) >= limit:
             break
+    if with_og:
+        fill_missing_images(out)
+    for item in out:
+        if not item.get("imgUrl"):
+            item.pop("imgUrl", None)
     return out
 
 
@@ -142,14 +196,20 @@ def self_test() -> None:
 
     sample_xml = """<?xml version="1.0" encoding="UTF-8"?>
     <rss><channel>
-      <item><title>  A &amp; B क्रिकेट  </title><link>https://example.com/1</link><category>खेलकुद</category></item>
+      <item>
+        <title>  A &amp; B क्रिकेट  </title>
+        <link>https://example.com/1</link>
+        <category>खेलकुद</category>
+        <description>&lt;img src="https://cdn.example.com/pic.jpg"&gt;</description>
+      </item>
       <item><title>B</title><link>https://example.com/2</link></item>
     </channel></rss>""".encode("utf-8")
     parsed = parse_feed(sample_xml, "टेस्ट", "politics", now)
     assert len(parsed) == 2
     assert parsed[0]["t"] == "A & B क्रिकेट"
     assert parsed[0]["cat"] == "sports" and parsed[0]["img"] == "news-sports"
-    assert parsed[1]["cat"] == "politics"
+    assert parsed[0]["imgUrl"] == "https://cdn.example.com/pic.jpg"
+    assert parsed[1]["cat"] == "politics" and parsed[1]["imgUrl"] == ""
     print("self-test passed")
 
 
@@ -172,7 +232,8 @@ def main() -> int:
     os.makedirs(os.path.dirname(args.out) or ".", exist_ok=True)
     with open(args.out, "w", encoding="utf-8") as f:
         json.dump(items, f, ensure_ascii=False, separators=(",", ":"))
-    print(f"wrote {len(items)} items to {args.out}")
+    with_img = sum(1 for x in items if x.get("imgUrl"))
+    print(f"wrote {len(items)} items ({with_img} with imgUrl) to {args.out}")
     return 0
 
 
