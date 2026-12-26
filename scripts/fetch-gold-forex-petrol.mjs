@@ -1,10 +1,10 @@
 // Fetches Fenegosida (gold/silver), NRB (forex) and NOC (petroleum) and writes static JSON
-// next to index.html (patro/data/*.json). Runs in GitHub Actions; Node 20+, no dependencies.
+// next to index.html (output/*.json). Runs in GitHub Actions; Node 20+, no dependencies.
 // Each source is independent: if one fails, its old file is kept and the others still update.
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import path from 'node:path';
 
-const DIR = process.env.DATA_DIR || 'patro/data';
+const DIR = process.env.DATA_DIR || 'output';
 const FEN = (process.env.FENEGOSIDA_BASE || 'https://api.fenegosida.org/api/website/v1/Dashboard').replace(/\/$/, '');
 const NRB = process.env.NRB_BASE || 'https://www.nrb.org.np/api/forex/v1/rates';
 const NOC = (process.env.NOC_BASE || 'https://noc.org.np').replace(/\/$/, '');

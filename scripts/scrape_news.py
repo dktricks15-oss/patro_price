@@ -155,7 +155,7 @@ def self_test() -> None:
 
 def main() -> int:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--out", default="patro/data/news.json")
+    parser.add_argument("--out", default="output/news.json")
     parser.add_argument("--limit", type=int, default=60)
     parser.add_argument("--test", action="store_true")
     args = parser.parse_args()

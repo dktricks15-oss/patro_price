@@ -1,7 +1,7 @@
 # Nepali Patro — live prices on GitHub
 
 सुन/चाँदी (Fenegosida), विदेशी विनिमय (NRB) र पेट्रोलियम (NOC) को दर GitHub Actions ले तानेर
-`patro/data/*.json` मा राख्छ। `index.html` त्यही फाइल पढ्छ (एउटै साइट भएकाले CORS को समस्या हुँदैन)।
+`output/*.json` मा राख्छ। `index.html` त्यही फाइल पढ्छ (एउटै साइट भएकाले CORS को समस्या हुँदैन)।
 
 ## सेटअप (एक पटक)
 1. यो पूरै फोल्डर GitHub repo मा push गर्नुहोस्।
