@@ -1,0 +1,42 @@
+name: Scrape Nepali News
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scrape-news
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Run self-test and scrape RSS feeds
+        run: |
+          python3 scripts/scrape_news.py --test
+          python3 scripts/scrape_news.py --out patro/data/news.json
+
+      - name: Commit patro/data/news.json if changed
+        run: |
+          git config user.name "news-bot"
+          git config user.email "news-bot@users.noreply.github.com"
+          git add patro/data/news.json
+          if git diff --cached --quiet; then
+            echo "No changes to news.json"
+            exit 0
+          fi
+          git commit -m "data: update news $(date -u +%F\ %H:%M)"
+          git pull --rebase -q
+          git push
+
+      - name: Purge jsDelivr CDN cache
+        if: success()
+        run: curl -fsS "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/patro/data/news.json" || true

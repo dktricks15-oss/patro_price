@@ -1,0 +1,180 @@
+#!/usr/bin/env python3
+"""Fetch Nepali news RSS feeds and emit compact news.json for NepaliPatro."""
+
+from __future__ import annotations
+
+import argparse
+import email.utils
+import html
+import json
+import os
+import re
+import sys
+import time
+import urllib.request
+import xml.etree.ElementTree as ET
+
+FEEDS = [
+    ("अनलाइन खबर", "https://www.onlinekhabar.com/feed", ""),
+    ("रातोपाटी", "https://www.ratopati.com/feed", ""),
+    ("सेतोपाटी", "https://www.setopati.com/feed", ""),
+    ("नेपालखबर", "https://nepalkhabar.com/feed", ""),
+    ("बीबीसी नेपाली", "https://feeds.bbci.co.uk/nepali/rss.xml", "world"),
+    ("टेक्नोलोजी खबर", "https://technologykhabar.com/feed/", "tech"),
+]
+
+# Ordered most-specific first; fallback is default_cat or "politics".
+CAT_RULES = [
+    ("sports", ("खेलकुद", "खेलकूद", "क्रिकेट", "फुटबल", "भलिबल", "ओडीआई", "लिग", "म्याच", "sports", "cricket", "football")),
+    ("tech", ("प्रविधि", "टेक्नोलोजी", "साइबर", "एआई", "सफ्टवेयर", "इन्टरनेट", "मोबाइल", "खगोल", "अन्तरिक्ष", "tech", "cyber")),
+    ("health", ("स्वास्थ्य", "अस्पताल", "चिकित्सा", "रोग", "औषधि", "खोप", "प्रदूषण", "आयुर्वेद", "health", "medical")),
+    ("economy", ("अर्थ", "बजार", "बैंक", "सेयर", "नेप्से", "सुन", "चाँदी", "मुद्रा", "रेमिट्यान्स", "इन्धन", "तेल", "बजेट", "कर", "व्यापार", "कर्पोरेट", "अटो", "economy", "business")),
+    ("entertainment", ("मनोरञ्जन", "चलचित्र", "फिल्म", "संगीत", "गीत", "कलाकार", "कन्सर्ट", "कथायेँ", "महोत्सव", "entertainment", "cinema", "music")),
+    ("literature", ("साहित्य", "कविता", "कवि", "उपन्यास", "कथा", "पुस्तक", "विमोचन", "literature")),
+    ("world", ("विश्व", "अन्तर्राष्ट्रिय", "अमेरिका", "चीन", "भारत", "युरोप", "रूस", "युक्रेन", "इजरायल", "गाजा", "world", "international")),
+    ("politics", ("राजनीति", "सरकार", "संसद", "मन्त्री", "प्रधानमन्त्री", "राष्ट्रपति", "दल", "निर्वाचन", "चुनाव", "प्रदेश", "अध्यादेश", "politics")),
+]
+
+CAT_IMG = {
+    "politics": "news-politics",
+    "sports": "news-sports",
+    "tech": "news-tech",
+    "health": "news-air-health",
+    "economy": "news-gold-silver",
+    "entertainment": "news-music-festival",
+    "world": "news-world",
+    "literature": "news-literature",
+}
+
+NP_DIGITS = str.maketrans("0123456789", "०१२३४५६७८९")
+
+
+def to_np(n: int) -> str:
+    return str(max(0, int(n))).translate(NP_DIGITS)
+
+
+def nepali_ago(ts: float, now: float) -> str:
+    mins = max(1, int((now - ts) // 60))
+    if mins < 60:
+        return f"{to_np(mins)} मिनेट अघि"
+    hours = mins // 60
+    if hours < 24:
+        return f"{to_np(hours)} घण्टा अघि"
+    return f"{to_np(hours // 24)} दिन अघि"
+
+
+def classify(cats: list[str], title: str, default_cat: str) -> str:
+    haystack = (" ".join(cats) + " " + title).lower()
+    for cat, keywords in CAT_RULES:
+        if any(k in haystack for k in keywords):
+            return cat
+    return default_cat or "politics"
+
+
+def parse_ts(pub_date: str, fallback: float) -> float:
+    if not pub_date:
+        return fallback
+    try:
+        dt = email.utils.parsedate_to_datetime(pub_date.strip())
+        return dt.timestamp()
+    except (TypeError, ValueError):
+        return fallback
+
+
+def parse_feed(xml_bytes: bytes, source: str, default_cat: str, now: float) -> list[dict]:
+    root = ET.fromstring(xml_bytes)
+    items = []
+    for idx, el in enumerate(root.findall(".//item")):
+        title = html.unescape(re.sub(r"\s+", " ", el.findtext("title") or "")).strip()
+        link = (el.findtext("link") or "").strip()
+        if not title:
+            continue
+        cats = [c.text.strip() for c in el.findall("category") if c.text and c.text.strip()]
+        cat = classify(cats, title, default_cat)
+        # Preserve feed order when pubDate is missing by stepping back 60s per item.
+        ts = parse_ts(el.findtext("pubDate") or "", now - idx * 60)
+        ts = min(ts, now)
+        items.append({
+            "t": title,
+            "s": source,
+            "ago": nepali_ago(ts, now),
+            "img": CAT_IMG[cat],
+            "cat": cat,
+            "ts": int(ts),
+            "url": link,
+        })
+    return items
+
+
+def fetch_all(now: float | None = None, limit: int = 60) -> list[dict]:
+    now = now or time.time()
+    collected: list[dict] = []
+    for source, url, default_cat in FEEDS:
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (NepaliPatro-NewsBot)"})
+            with urllib.request.urlopen(req, timeout=12) as resp:
+                collected.extend(parse_feed(resp.read(), source, default_cat, now))
+        except Exception as exc:
+            print(f"warn: failed {source} ({url}): {exc}", file=sys.stderr)
+
+    collected.sort(key=lambda x: x["ts"], reverse=True)
+    seen: set[str] = set()
+    out: list[dict] = []
+    for item in collected:
+        key = re.sub(r"\s+", " ", item["t"]).strip()
+        if key in seen:
+            continue
+        seen.add(key)
+        out.append(item)
+        if len(out) >= limit:
+            break
+    return out
+
+
+def self_test() -> None:
+    now = 1_700_000_000.0
+    assert nepali_ago(now - 540, now) == "९ मिनेट अघि"
+    assert nepali_ago(now - 7200, now) == "२ घण्टा अघि"
+    assert nepali_ago(now - 86400, now) == "१ दिन अघि"
+    assert classify(["खेलकुद"], "क्रिकेट जित", "") == "sports"
+    assert classify([], "नयाँ चलचित्र", "") == "entertainment"
+    assert classify([], "अन्य समाचार", "world") == "world"
+
+    sample_xml = """<?xml version="1.0" encoding="UTF-8"?>
+    <rss><channel>
+      <item><title>  A &amp; B क्रिकेट  </title><link>https://example.com/1</link><category>खेलकुद</category></item>
+      <item><title>B</title><link>https://example.com/2</link></item>
+    </channel></rss>""".encode("utf-8")
+    parsed = parse_feed(sample_xml, "टेस्ट", "politics", now)
+    assert len(parsed) == 2
+    assert parsed[0]["t"] == "A & B क्रिकेट"
+    assert parsed[0]["cat"] == "sports" and parsed[0]["img"] == "news-sports"
+    assert parsed[1]["cat"] == "politics"
+    print("self-test passed")
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--out", default="patro/data/news.json")
+    parser.add_argument("--limit", type=int, default=60)
+    parser.add_argument("--test", action="store_true")
+    args = parser.parse_args()
+
+    if args.test:
+        self_test()
+        return 0
+
+    items = fetch_all(limit=args.limit)
+    if not items:
+        print("error: no news items fetched from any feed", file=sys.stderr)
+        return 1
+
+    os.makedirs(os.path.dirname(args.out) or ".", exist_ok=True)
+    with open(args.out, "w", encoding="utf-8") as f:
+        json.dump(items, f, ensure_ascii=False, separators=(",", ":"))
+    print(f"wrote {len(items)} items to {args.out}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
