@@ -1,7 +1,166 @@
 {
  "live": true,
- "updated": "2027-01-01T06:55:25.226Z",
+ "updated": "2027-01-02T06:16:34.696Z",
  "days": [
+  {
+   "date": "2027-01-02",
+   "rates": [
+    [
+     "INR",
+     "Indian Rupee",
+     100,
+     160,
+     160.15
+    ],
+    [
+     "USD",
+     "U.S. Dollar",
+     1,
+     149.4,
+     150
+    ],
+    [
+     "EUR",
+     "European Euro",
+     1,
+     157.48,
+     158.12
+    ],
+    [
+     "GBP",
+     "UK Pound Sterling",
+     1,
+     189.39,
+     190.15
+    ],
+    [
+     "CHF",
+     "Swiss Franc",
+     1,
+     170.73,
+     171.42
+    ],
+    [
+     "AUD",
+     "Australian Dollar",
+     1,
+     96.75,
+     97.14
+    ],
+    [
+     "CAD",
+     "Canadian Dollar",
+     1,
+     103.28,
+     103.7
+    ],
+    [
+     "SGD",
+     "Singapore Dollar",
+     1,
+     114.56,
+     115.02
+    ],
+    [
+     "JPY",
+     "Japanese Yen",
+     10,
+     9.17,
+     9.2
+    ],
+    [
+     "CNY",
+     "Chinese Yuan",
+     1,
+     22.41,
+     22.5
+    ],
+    [
+     "SAR",
+     "Saudi Arabian Riyal",
+     1,
+     39.81,
+     39.97
+    ],
+    [
+     "QAR",
+     "Qatari Riyal",
+     1,
+     40.97,
+     41.13
+    ],
+    [
+     "THB",
+     "Thai Baht",
+     1,
+     4.38,
+     4.4
+    ],
+    [
+     "AED",
+     "UAE Dirham",
+     1,
+     40.68,
+     40.84
+    ],
+    [
+     "MYR",
+     "Malaysian Ringgit",
+     1,
+     35.74,
+     35.89
+    ],
+    [
+     "KRW",
+     "South Korean Won",
+     100,
+     11.23,
+     11.27
+    ],
+    [
+     "SEK",
+     "Swedish Kroner",
+     1,
+     14.01,
+     14.07
+    ],
+    [
+     "DKK",
+     "Danish Kroner",
+     1,
+     21.07,
+     21.15
+    ],
+    [
+     "HKD",
+     "Hong Kong Dollar",
+     1,
+     19.05,
+     19.12
+    ],
+    [
+     "KWD",
+     "Kuwaity Dinar",
+     1,
+     481.24,
+     483.17
+    ],
+    [
+     "BHD",
+     "Bahrain Dinar",
+     1,
+     396.21,
+     397.8
+    ],
+    [
+     "OMR",
+     "Omani Rial",
+     1,
+     388.02,
+     389.58
+    ]
+   ]
+  },
   {
    "date": "2027-01-01",
    "rates": [
